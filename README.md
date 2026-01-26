@@ -1,4 +1,4 @@
-# HTML Developer Assignment – Pixel-Perfect Webpage
+# HTML GTG Project – Pixel-Perfect Webpage
 
 ## 📌 Project Overview
 This project is a pixel-perfect, fully responsive webpage created by converting a Figma design into a functional website using **HTML, CSS, and JavaScript** only. The objective was to match the UI exactly while implementing interactive features and clean code practices.
