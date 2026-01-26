@@ -1,6 +1,5 @@
 # HTML GTG Project – Pixel-Perfect Webpage
-
-https://drive.google.com/file/d/1tl7wdkTRXiy9TAwqybuU7d3GVUc8WeNx/view?usp=sharing
+<img width="831" height="514" alt="Screenshot 2026-01-26 143645" src="https://github.com/user-attachments/assets/df70c958-36dc-48e7-b117-8bb49c7b51f6" />
 
 ## 📌 Project Overview
 This project is a pixel-perfect, fully responsive webpage created by converting a Figma design into a functional website using **HTML, CSS, and JavaScript** only. The objective was to match the UI exactly while implementing interactive features and clean code practices.
